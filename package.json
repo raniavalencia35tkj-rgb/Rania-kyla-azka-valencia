@@ -1,0 +1,22 @@
+{
+  "name": "personal-portfolio-rania-kyla",
+  "version": "1.0.0",
+  "description": "Portofolio Pribadi Bertema Vintage Klasik (Coklat, Nude, Putih) - Siap Deploy di Vercel",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "deploy": "npx vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "vintage",
+    "personal-website",
+    "vercel",
+    "html5",
+    "css3",
+    "responsive"
+  ],
+  "author": "Rania Kyla",
+  "license": "MIT"
+}
